@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="环境监测、IoT、软件开发知识库 - 系统性技术知识整理">
+  <title>知识库 · 吴壮壮</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">W</span>
+        吴壮壮
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="blog.html">博客</a></li>
+        <li><a href="kb.html">知识库</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li>
+          <button id="themeToggle" class="theme-toggle" aria-label="切换主题">🌙</button>
+        </li>
+      </ul>
+      <button class="mobile-menu-btn" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page-content">
+
+    <div class="page-header">
+      <h1>知识库</h1>
+      <p>系统性整理的技术知识，按领域分类，持续更新。</p>
+    </div>
+
+    <div class="kb-grid">
+
+      <!-- 1. 环境监测 -->
+      <div class="kb-category">
+        <div class="cat-icon">🌿</div>
+        <h3>环境监测技术</h3>
+        <p>涵盖烟气分析、粉尘检测、VOCs监测、水质检测等领域的技术原理、标准方法与实操指南。</p>
+        <div class="kb-count">18 篇文章 · 持续更新</div>
+        <ul class="kb-items">
+          <li>固定污染源废气监测技术规范</li>
+          <li>β射线法与振荡天平法粉尘测量对比</li>
+          <li>阻容法与冷镜法含湿量测定比较</li>
+          <li>CEMS 系统日常运维与故障排查</li>
+          <li>低浓度颗粒物采样技术要点</li>
+        </ul>
+      </div>
+
+      <!-- 2. IoT 物联网 -->
+      <div class="kb-category">
+        <div class="cat-icon">📡</div>
+        <h3>IoT 物联网</h3>
+        <p>物联网核心技术栈，从感知层到应用层的完整技术体系与实践经验。</p>
+        <div class="kb-count">12 篇文章 · 持续更新</div>
+        <ul class="kb-items">
+          <li>传感器选型与信号处理基础</li>
+          <li>MQTT / CoAP 协议对比与选型</li>
+          <li>边缘计算网关架构设计</li>
+          <li>IoT 数据上云方案（MQTT + Kafka）</li>
+          <li>设备远程固件升级（OTA）实践</li>
+        </ul>
+      </div>
+
+      <!-- 3. 软件工程 -->
+      <div class="kb-category">
+        <div class="cat-icon">💻</div>
+        <h3>软件工程</h3>
+        <p>系统设计、前后端开发、数据库、DevOps 等软件工程全栈知识体系。</p>
+        <div class="kb-count">15 篇文章 · 持续更新</div>
+        <ul class="kb-items">
+          <li>WEB 应用架构演进：单体→微服务</li>
+          <li>RESTful API 设计规范</li>
+          <li>数据库选型：SQL vs NoSQL</li>
+          <li>前端工程化：构建工具与组件化</li>
+          <li>CI/CD 流水线搭建实践</li>
+        </ul>
+      </div>
+
+      <!-- 4. 产品管理 -->
+      <div class="kb-category">
+        <div class="cat-icon">📋</div>
+        <h3>产品设计与规划</h3>
+        <p>从需求挖掘到产品落地的全流程方法论与实操工具。</p>
+        <div class="kb-count">10 篇文章 · 持续更新</div>
+        <ul class="kb-items">
+          <li>需求调研方法与工具</li>
+          <li>MVP 最小可行产品设计</li>
+          <li>竞品分析框架与案例</li>
+          <li>产品原型工具对比（Figma/墨刀）</li>
+          <li>技术产品化路径规划</li>
+        </ul>
+      </div>
+
+      <!-- 5. 标准规范 -->
+      <div class="kb-category">
+        <div class="cat-icon">📐</div>
+        <h3>标准与法规</h3>
+        <p>生态环境监测领域相关国家标准、行业标准及法规文件的系统性梳理。</p>
+        <div class="kb-count">8 篇文章 · 持续更新</div>
+        <ul class="kb-items">
+          <li>HJ 75/76 固定污染源烟气排放连续监测</li>
+          <li>HJ 836 低浓度颗粒物测定</li>
+          <li>GB/T 16157 固定污染源排气中颗粒物测定</li>
+          <li>生态环境监测机构资质认定要求</li>
+          <li>VOCs 排放标准体系梳理</li>
+        </ul>
+      </div>
+
+      <!-- 6. 数据分析 -->
+      <div class="kb-category">
+        <div class="cat-icon">📊</div>
+        <h3>数据分析与可视化</h3>
+        <p>数据处理、统计分析、可视化工具与实战案例。</p>
+        <div class="kb-count">6 篇文章 · 持续更新</div>
+        <ul class="kb-items">
+          <li>Python 数据处理（Pandas 基础）</li>
+          <li>环境监测数据异常检测方法</li>
+          <li>数据可视化工具对比</li>
+          <li>Excel 高级数据分析技巧</li>
+          <li>监测报表自动化生成</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 吴壮壮 · 用知识驱动实践</div>
+      <div class="footer-links">
+        <a href="about.html">关于</a>
+        <a href="blog.html">博客</a>
+        <a href="kb.html">知识库</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="回到顶部">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

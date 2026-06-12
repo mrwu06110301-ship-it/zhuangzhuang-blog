@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="技术博客文章列表 - 环境监测、IoT、软件开发、产品管理">
+  <title>博客 · 吴壮壮</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 导航栏 -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">W</span>
+        吴壮壮
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="blog.html">博客</a></li>
+        <li><a href="kb.html">知识库</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li>
+          <button id="themeToggle" class="theme-toggle" aria-label="切换主题">🌙</button>
+        </li>
+      </ul>
+      <button class="mobile-menu-btn" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page-content">
+
+    <div class="page-header">
+      <h1>博客</h1>
+      <p>记录技术思考、行业洞察与实践经验。</p>
+      <!-- 搜索 -->
+      <div style="margin-top: 20px; max-width: 400px;">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="搜索文章..."
+          style="width:100%; padding:10px 16px; border:1px solid var(--border-color); border-radius:var(--radius-md); background:var(--bg-surface); color:var(--text-primary); font-size:0.9rem; outline:none; transition:border-color var(--transition);"
+          onfocus="this.style.borderColor='var(--color-primary)'"
+          onblur="this.style.borderColor=''"
+        >
+      </div>
+    </div>
+
+    <div class="blog-list">
+
+      <!-- 文章 1 -->
+      <article class="blog-post">
+        <div class="post-meta">
+          <span class="post-category">技术科普</span>
+          <span>2026-06-10</span>
+          <span>·</span>
+          <span>8 分钟阅读</span>
+        </div>
+        <h3><a href="#">固定污染源废气含湿量测定：阻容法技术原理与产品设计区别</a></h3>
+        <p>本文深入剖析阻容法测定含湿量的核心技术原理，包括电阻测温度、电容测湿度、压力补偿机制、180℃限值要求等，并详细对比抽取式与原位式两种产品形态的设计差异与适用场景，为设备选型和产品设计提供参考。</p>
+        <div class="post-tags">
+          <span>含湿量</span>
+          <span>阻容法</span>
+          <span>固定污染源</span>
+          <span>CEMS</span>
+        </div>
+      </article>
+
+      <!-- 文章 2 -->
+      <article class="blog-post">
+        <div class="post-meta">
+          <span class="post-category">行业洞察</span>
+          <span>2026-06-05</span>
+          <span>·</span>
+          <span>12 分钟阅读</span>
+        </div>
+        <h3><a href="#">环境监测行业趋势：从政策驱动到技术驱动的转型</a></h3>
+        <p>在双碳目标与生态环境治理深入推进的背景下，环境监测行业正经历从政策驱动向技术驱动的深刻转型。本文分析了碳监测、VOCs治理、智慧环保、智能化运维等方向的政策变化与技术演进趋势。</p>
+        <div class="post-tags">
+          <span>行业趋势</span>
+          <span>政策解读</span>
+          <span>低碳</span>
+          <span>智慧环保</span>
+        </div>
+      </article>
+
+      <!-- 文章 3 -->
+      <article class="blog-post">
+        <div class="post-meta">
+          <span class="post-category">技术实践</span>
+          <span>2026-05-28</span>
+          <span>·</span>
+          <span>6 分钟阅读</span>
+        </div>
+        <h3><a href="#">烟尘采样流量越大越好吗？采样参数优化实践</a></h3>
+        <p>基于等速采样原理，分析了采样流量对测量精度的影响机制，讨论了低浓度粉尘与高浓度粉尘场景下的最优流量选择策略，并分享了实际现场测试中的参数调整经验。</p>
+        <div class="post-tags">
+          <span>烟尘采样</span>
+          <span>等速采样</span>
+          <span>参数优化</span>
+          <span>现场测试</span>
+        </div>
+      </article>
+
+      <!-- 文章 4 -->
+      <article class="blog-post">
+        <div class="post-meta">
+          <span class="post-category">产品管理</span>
+          <span>2026-05-20</span>
+          <span>·</span>
+          <span>10 分钟阅读</span>
+        </div>
+        <h3><a href="#">从嵌入式开发到产品经理：转岗三年的思考</a></h3>
+        <p>从嵌入式开发起步，经历项目管理、市场推广，最终走向产品经理岗位。这篇文章回顾了过去三年从技术到产品的转型过程，分享了在需求挖掘、产品规划、跨部门协作等方面的实践心得。</p>
+        <div class="post-tags">
+          <span>职业成长</span>
+          <span>产品思维</span>
+          <span>技术转管理</span>
+          <span>经验总结</span>
+        </div>
+      </article>
+
+      <!-- 文章 5 -->
+      <article class="blog-post">
+        <div class="post-meta">
+          <span class="post-category">IoT 技术</span>
+          <span>2026-05-15</span>
+          <span>·</span>
+          <span>7 分钟阅读</span>
+        </div>
+        <h3><a href="#">环境监测领域的 IoT 架构设计与实践</a></h3>
+        <p>介绍面向环境监测场景的 IoT 系统架构设计，涵盖传感器数据采集、边缘计算网关、云端数据存储与分析、设备远程运维等核心技术环节，并结合具体案例分享实践经验。</p>
+        <div class="post-tags">
+          <span>IoT</span>
+          <span>架构设计</span>
+          <span>边缘计算</span>
+          <span>数据采集</span>
+        </div>
+      </article>
+
+      <!-- 文章 6 -->
+      <article class="blog-post">
+        <div class="post-meta">
+          <span class="post-category">软件开发</span>
+          <span>2026-05-08</span>
+          <span>·</span>
+          <span>5 分钟阅读</span>
+        </div>
+        <h3><a href="#">IQCS 与 LIMS 数据采集接口设计与实践</a></h3>
+        <p>围绕 IQCS 在线监测平台与 LIMS 实验室信息管理系统的数据对接需求，讨论了接口协议设计、数据标准化、断点续传与数据一致性保障等关键技术点的实现方案。</p>
+        <div class="post-tags">
+          <span>接口设计</span>
+          <span>数据对接</span>
+          <span>IQCS</span>
+          <span>LIMS</span>
+        </div>
+      </article>
+
+      <!-- 文章 7 -->
+      <article class="blog-post">
+        <div class="post-meta">
+          <span class="post-category">行业洞察</span>
+          <span>2026-04-25</span>
+          <span>·</span>
+          <span>8 分钟阅读</span>
+        </div>
+        <h3><a href="#">CIEPEC 2026 展会观察：环境监测技术新动向</a></h3>
+        <p>参加第二十四届中国国际环保展览会（CIEPEC）后的观察与思考，梳理了展会中展出的新技术、新产品，以及各主要厂商的技术路线与市场策略变化。</p>
+        <div class="post-tags">
+          <span>CIEPEC</span>
+          <span>展会观察</span>
+          <span>竞品分析</span>
+          <span>市场动态</span>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 吴壮壮 · 用知识驱动实践</div>
+      <div class="footer-links">
+        <a href="about.html">关于</a>
+        <a href="blog.html">博客</a>
+        <a href="kb.html">知识库</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="回到顶部">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
